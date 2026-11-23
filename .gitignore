@@ -21,3 +21,5 @@
 !wallpaper.jpg
 !.emacs*
 !.vimrc
+
+!.emacs.d/*.el
